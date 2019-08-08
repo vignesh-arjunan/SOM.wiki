@@ -16,6 +16,7 @@ Some inherent problems with the training algorithm typically used to train the S
 been listed below.
 
 **Problem**
+
 The problems of the traditional training algorithm are as follows:
 1. There is no way to determine how well a self organizing map(SOM) has been trained. For example there
 is no way to say which SOM is better given 2 SOMs, which have been trained with the same input
@@ -30,6 +31,7 @@ reliably and ruggedly used for pattern recognition purposes, especially when the
 are very critical like for example Fingerprint based authentication.
 
 **Problem Solution**
+
 The solution for the above mentioned problems is as follows. We can use a different approach for
 training the SOM. To find out the winning neural for a given input vector (feature map), we simply don't go by
 the euclidean distance, but also consider the degrees of freedom. The winner will have the most number of
@@ -45,6 +47,9 @@ For detailed discussion on the suggested training methodology, please visit my b
 The above suggested training methodology will solve all the problems listed in the traditional SOM
 training methodology thereby can make the SOM more reliable, rugged and ready for critical pattern recognition
 solutions.
+
 References:
+
 [1] [http://en.wikipedia.org/wiki/Self-organizing_map](http://en.wikipedia.org/wiki/Self-organizing_map)
+
 [2] [http://vignesh-arjunan.blogspot.com](http://vignesh-arjunan.blogspot.com)
