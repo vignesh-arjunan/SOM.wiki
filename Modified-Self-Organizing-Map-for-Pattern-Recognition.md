@@ -1,17 +1,23 @@
-Abstract: - Traditional Kohonen's Self Organizing Maps are well suited for Pattern Recognition, but since there
+**Abstract**
+
+Traditional Kohonen's Self Organizing Maps are well suited for Pattern Recognition, but since there
 are some drawbacks (listed below) in the training algorithm used for the self organizing maps the proposed
 approach addresses these issues, there by improving the ruggedness and reliability of self organizing maps.
 Key-Words: - Kohonen's Self Organizing Map Neural Network Euclidean Distance Degrees of Freedom
 
 **Introduction**
+
 Kohonen's Self Organizing Maps are ideal for pattern recognition requirements. Because ideally they
 don't need thousands of pattern for their training. They can be just given the pattern of interest to train itself.
 Having said that the training of a typical self organizing map is not good enough.
 The typical training methodology of a Self Organizing Map is based on the following formulation.
+
 The update formula for a neuron with weight vector Wv(t) is
+
 Wv(t + 1) = Wv(t) + Θ (v, t) α(t)(D(t) - Wv(t)), ..........[1]
-where α(t) is a monotonically decreasing learning coefficient and D(t) is the input vector. The
-neighborhood function Θ(v, t) depends on the lattice distance between the BMU and neuron v.
+
+where α(t) is a monotonically decreasing learning coefficient and D(t) is the input vector. 
+The neighborhood function Θ(v, t) depends on the lattice distance between the BMU and neuron v.
 Some inherent problems with the training algorithm typically used to train the Self Organizing Map have
 been listed below.
 
@@ -44,6 +50,7 @@ For detailed discussion on the suggested training methodology, please visit my b
 [http://vignesh-arjunan.blogspot.com](http://vignesh-arjunan.blogspot.com) and watch the video in it.
 
 **Conclusion**
+
 The above suggested training methodology will solve all the problems listed in the traditional SOM
 training methodology thereby can make the SOM more reliable, rugged and ready for critical pattern recognition
 solutions.
