@@ -47,7 +47,7 @@ We can stop training when all the neurons have been trained to win in at least t
 degrees of freedom, that has been decided for the SOM. The more this minimum number is, the better the SOM
 is considered to be.
 For detailed discussion on the suggested training methodology, please visit my blog at
-[http://vignesh-arjunan.blogspot.com](http://vignesh-arjunan.blogspot.com) and watch the video in it.
+[http://vignesh-arjunan.blogspot.com](http://vignesh-arjunan.blogspot.com) and watch [video](https://www.youtube.com/playlist?list=PLEwB00vQiHg-qJ2Ch4cDy3BYSah7CHPQq).
 
 **Conclusion**
 
